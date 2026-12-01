@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praia do Pet | Pet Shop, Banho & Tosa e Boutique</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-area">
+                <img src="praia pet.jpg" alt="Logo Praia do Pet" class="logo-img">
+                <div class="logo-text">
+                    <h1>PRAIA <span>do</span> PET</h1>
+                    <p>Respeito • Responsabilidade • Carinho</p>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio">Início</a>
+                <a href="#pilares">Nossos Valores</a>
+                <a href="#servicos">Banho & Tosa</a>
+                <a href="#loja">Loja Online</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-btn" id="openCartBtn" aria-label="Abrir Carrinho">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge"><i class="fas fa-paw"></i> Bem-vindo ao paraíso do seu melhor amigo</span>
+                <h2>Onde o cuidado tem brisa de <span>carinho e lambeijos</span></h2>
+                <p>No <strong>Praia do Pet</strong>, tratamos cada cão e gato como parte da família. Oferecemos estética animal sem estresse, rações selecionadas, acessórios exclusivos e muito amor.</p>
+                <div class="hero-buttons">
+                    <a href="#loja" class="btn btn-primary"><i class="fas fa-store"></i> Ver Produtos</a>
+                    <a href="#servicos" class="btn btn-secondary"><i class="fas fa-calendar-check"></i> Agendar Banho</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=80" alt="Cachorro feliz com óculos de sol">
+                <div class="floating-card">
+                    <i class="fas fa-heart"></i>
+                    <div>
+                        <strong>+1.500 Pets</strong>
+                        <span>Atendidos com amor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,40 C360,100 1080,-20 1440,50 L1440,100 L0,100 Z" fill="#FFFFFF"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Os 4 Pilares da Marca -->
+    <section id="pilares" class="pillars">
+        <div class="container">
+            <div class="section-title">
+                <span>Nossa Essência</span>
+                <h2>Os 4 Pilares da Praia do Pet</h2>
+                <p>Guiamos cada atendimento pelos valores estampados na nossa marca</p>
+            </div>
+
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3>Respeito</h3>
+                    <p>Respeitamos o tempo, o temperamento e os limites de cada pet, sem pressa e sem traumas.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-shield-dog"></i></div>
+                    <h3>Responsabilidade</h3>
+                    <p>Produtos hipoalergênicos, ambiente higienizado e monitoramento constante da segurança.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Carinho</h3>
+                    <p>Atenção individualizada e afeto genuíno para que seu pet se sinta em casa o tempo todo.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-face-grin-hearts"></i></div>
+                    <h3>Lambeijos</h3>
+                    <p>A melhor recompensa do nosso trabalho: pets felizes, cheirosos e abanando o rabo na saída!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços e Agendamento -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-title">
+                <span>Estética & Bem-Estar</span>
+                <h2>Nossos Serviços</h2>
+                <p>Agende direto pelo site com confirmação rápida no WhatsApp</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=600&q=80" alt="Banho Relaxante">
+                    <div class="service-info">
+                        <h3>Banho Relaxante</h3>
+                        <p>Água morna, shampoos neutros dermatológicos, limpeza de ouvidos, corte de unhas e perfume suave.</p>
+                        <div class="service-footer">
+                            <span class="price">A partir de R$ 55,00</span>
+                            <button class="btn-outline" onclick="preencherAgendamento('Banho Relaxante')">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&q=80" alt="Tosa Higiênica e Bebê">
+                    <div class="service-info">
+                        <h3>Tosa Higiênica & na Tesoura</h3>
+                        <p>Acabamento impecável respeitando o padrão da raça ou estilo personalizado para o conforto térmico.</p>
+                        <div class="service-footer">
+                            <span class="price">A partir de R$ 75,00</span>
+                            <button class="btn-outline" onclick="preencherAgendamento('Tosa Higiênica / Tesoura')">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="praia pet.jpg" alt="Spa Day e Hidratação">
+                    <div class="service-info">
+                        <h3>Spa Day & Hidratação</h3>
+                        <p>Hidratação profunda com óleo de coco e queratina vegetal para pelos macios, brilhantes e sem nós.</p>
+                        <div class="service-footer">
+                            <span class="price">A partir de R$ 90,00</span>
+                            <button class="btn-outline" onclick="preencherAgendamento('Spa Day & Hidratação')">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formulário Rápido de Agendamento -->
+            <div class="booking-box" id="boxAgendamento">
+                <h3><i class="fas fa-calendar-alt"></i> Agendar Horário para seu Pet</h3>
+                <form id="bookingForm" class="booking-form">
+                    <input type="text" id="tutorName" placeholder="Seu Nome" required>
+                    <input type="text" id="petName" placeholder="Nome do Pet e Raça/Porte" required>
+                    <select id="serviceSelect" required>
+                        <option value="">Escolha o Serviço...</option>
+                        <option value="Banho Relaxante">Banho Relaxante</option>
+                        <option value="Tosa Higiênica / Tesoura">Tosa Higiênica / Tesoura</option>
+                        <option value="Banho + Tosa Completa">Banho + Tosa Completa</option>
+                        <option value="Spa Day & Hidratação">Spa Day & Hidratação</option>
+                    </select>
+                    <input type="date" id="bookingDate" required>
+                    <button type="submit" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Confirmar no WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loja Online -->
+    <section id="loja" class="shop">
+        <div class="container">
+            <div class="section-title">
+                <span>Boutique & Nutrição</span>
+                <h2>Loja Praia do Pet</h2>
+                <p>Adicione itens ao carrinho e finalize seu pedido com entrega rápida</p>
+            </div>
+
+            <!-- Filtros -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="todos">Todos</button>
+                <button class="filter-btn" data-category="racoes">Rações & Petiscos</button>
+                <button class="filter-btn" data-category="brinquedos">Brinquedos</button>
+                <button class="filter-btn" data-category="acessorios">Acessórios & Camas</button>
+                <button class="filter-btn" data-category="higiene">Higiene</button>
+            </div>
+
+            <!-- Grade de Produtos (Renderizada via JS) -->
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="praia pet.jpg" alt="Praia do Pet" class="footer-logo">
+                <p>Respeito, responsabilidade, carinho e lambeijos em cada detalhe. O lugar favorito do seu melhor amigo.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#pilares">Nossos Valores</a></li>
+                    <li><a href="#servicos">Banho & Tosa</a></li>
+                    <li><a href="#loja">Loja Online</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Atendimento</h4>
+                <p><i class="fas fa-location-dot"></i> Av. Beira Mar, 1250 - Centro</p>
+                <p><i class="fas fa-phone"></i> (55) 99999-9999</p>
+                <p><i class="fas fa-clock"></i> Seg a Sáb: 08h30 às 19h00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Praia do Pet - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Gaveta do Carrinho (Modal Lateral) -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Seu Carrinho</h3>
+            <button id="closeCartBtn" class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <!-- Itens inseridos via JS -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-customer">
+                <input type="text" id="customerName" placeholder="Seu nome completo" required>
+                <input type="text" id="customerAddress" placeholder="Endereço de entrega ou 'Retirar na loja'" required>
+                <select id="paymentMethod">
+                    <option value="PIX">Pagamento via PIX</option>
+                    <option value="Cartão na Entrega">Cartão na Entrega</option>
+                    <option value="Dinheiro">Dinheiro</option>
+                </select>
+            </div>
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotalValue">R$ 0,00</strong>
+            </div>
+            <button id="checkoutWhatsappBtn" class="btn btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Finalizar Pedido no WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Toast de Notificação -->
+    <div id="toast" class="toast">Produto adicionado ao carrinho!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
